@@ -1,0 +1,8 @@
+version: 1
+environment:
+  packages: [python-3.13]
+checks:
+  consent:
+    cmd: |
+      python3 -I -B .chainguard/consent/test_consent.py &&
+      python3 -I -B .chainguard/consent/check.py

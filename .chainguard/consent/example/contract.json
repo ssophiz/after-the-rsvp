@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "people": [
+    {
+      "fields": {"badge": "Cedar", "session": "Tides", "contact": "desk-a@example.invalid"},
+      "web": {"grant": ["badge", "session"], "withdraw": ["badge", "session"]},
+      "print": {"grant": ["badge", "session"], "withdraw": ["badge"]}
+    },
+    {
+      "fields": {"badge": "Cedar", "session": "Paper", "contact": "desk-b@example.invalid"},
+      "web": {"grant": ["badge", "session"], "withdraw": []},
+      "print": {"grant": ["badge"], "withdraw": []}
+    },
+    {
+      "fields": {"badge": "Flint", "session": "Tides", "contact": "desk-c@example.invalid"},
+      "web": {"grant": ["session"], "withdraw": []},
+      "print": {"grant": ["session"], "withdraw": []}
+    }
+  ]
+}
