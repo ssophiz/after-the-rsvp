@@ -3,6 +3,8 @@ environment:
   packages: [python-3.13]
 checks:
   consent:
-    cmd: |
-      python3 -I -B .chainguard/consent/test_consent.py &&
-      python3 -I -B .chainguard/consent/check.py
+    steps:
+      - name: Verify the checker on synthetic records
+        cmd: [python3, -I, -B, .chainguard/consent/test_consent.py]
+      - name: Compare project exports when present
+        cmd: [python3, -I, -B, .chainguard/consent/check.py]
